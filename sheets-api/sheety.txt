@@ -1,0 +1,12 @@
+To use Sheety:
+1)  Create a new worksheet in Google Sheets.  Be sure you have the right google account.
+  *)  Do not use ID as a column as "id" is an implied column
+2)  Copy the url for your worksheet.
+3)  In Sheety, create a new project.  Add the google worksheet url.
+4)  In Sheety, go to Authentication, choose "Bearer (Token)", and enter your token value.
+  a)  BigBadBEARerTOKEn974
+  b)  Authorization: Bearer BigBadBEARerTOKEn974
+5)  In Sheety, go to API, and grab the endpoint
+  a)  https://api.sheety.co/96b4e2bf688d289bc1784cb67e21ce48/testWorksheet/sheet1
+  b)  Now's the time to update the worksheet and sheet names.
+6)  Column changes can be made only in google sheets.

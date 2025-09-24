@@ -1,0 +1,56 @@
+
+
+USER
+{
+    "token": "SeThCrEaTeDT0K3N",
+    "username": "sethclose",
+    "agreeTermsOfService": "yes",
+    "notMinor": "yes"
+}
+{
+    "message": "This user already exist.",
+    "isSuccess": false
+}
+
+GRAPH
+{
+    "id": "graph1",
+    "name": "Habit Graph",
+    "unit": "Times",
+    "type": "int",
+    "color": "shibafu",
+    "timezone": "America/Los_Angeles"
+}
+{
+    "message": "This graphID already exist.",
+    "isSuccess": false
+}
+
+POST 20250914
+{
+    "date": "20250914",
+    "quantity": "6"
+}
+{
+    "message": "Success.",
+    "isSuccess": true
+}
+
+UPDATE 20250914
+{
+    "date": "20250914",
+    "quantity": "15"
+}
+{
+    "message": "Success.",
+    "isSuccess": true
+}
+
+DELETE 20250914
+{
+    "date": "20250914"
+}
+{
+    "message": "Success.",
+    "isSuccess": true
+}
